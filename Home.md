@@ -1,1 +1,1 @@
-[FTC software learning pageFTC software learning page](https://docs.google.com/document/d/1hUu_ztbcPwUEVyTR-oTDud6w48ZqmPyCk59yOXEvbRM/edit?usp=sharing)
+[FTC software learning page](https://docs.google.com/document/d/1hUu_ztbcPwUEVyTR-oTDud6w48ZqmPyCk59yOXEvbRM/edit?usp=sharing)
